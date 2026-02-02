@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ash | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">ASH</div>
+        <ul class="nav-links">
+            <li><a href="index.html" style="color: #fff;">Home</a></li>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="certificates.html">Certificates</a></li>
+            <li><a href="contact.html">Contact Me</a></li>
+        </ul>
+    </nav>
+
+    <main class="hero-section">
+        <div class="hero-left">
+            <h1>Hi, I'm Jan Ashley De Vera Nabong.</h1>
+            <p class="tagline">4th Year Computer Engineering Student |<br> Web Development & AWS Enthusiast</p>
+            <p class="intro-text">
+                I’m a Computer Engineering student in the Philippines who believes that growth comes from the grind.
+                 My journey hasn't been easy, and I've faced my share of struggles navigating this path on my own, 
+                 but I show up every single day to become the best version of myself. 
+                 Right now, I am pouring all my effort into mastering Web Development and AWS Cloud Infrastructure. 
+                 I may not be an expert yet, but I am ready to invest my time and energy into learning and delivering value as a developer.
+            </p>
+            
+            <a href="assets/documents/Resume_Jan_Ashley_Nabong.pdf" class="resume-btn" download>Download Resume</a>
+        </div>
+
+        <div class="hero-right">
+            <div id="game-container">
+                
+                <div class="game-header">
+                    <h3>Tic-Tac-Toe</h3>
+                    <div class="score-board">
+                        <div class="score-item">Visitor <span id="visitor-score">0</span></div>
+                        <div class="score-item">Ash <span id="ash-score">0</span></div>
+                    </div>
+                </div>
+
+                <div class="game-content">
+                    <div id="game-status">Ready to Challenge me?</div>
+                    
+                    <div id="board" class="hidden">
+                        <div class="cell" onclick="makeMove(0)"></div>
+                        <div class="cell" onclick="makeMove(1)"></div>
+                        <div class="cell" onclick="makeMove(2)"></div>
+                        <div class="cell" onclick="makeMove(3)"></div>
+                        <div class="cell" onclick="makeMove(4)"></div>
+                        <div class="cell" onclick="makeMove(5)"></div>
+                        <div class="cell" onclick="makeMove(6)"></div>
+                        <div class="cell" onclick="makeMove(7)"></div>
+                        <div class="cell" onclick="makeMove(8)"></div>
+                    </div>
+                </div>
+
+                <div class="game-controls">
+                    <div id="setup-buttons">
+                        <p>Who starts?</p>
+                        <div class="btn-group">
+                            <button onclick="startGame('visitor')">Me (P1)</button>
+                            <button onclick="startGame('ash')">Ash (P2)</button>
+                        </div>
+                    </div>
+
+                    <button id="reset-btn" class="hidden" onclick="resetBoard()">Play Again</button>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Ash.</p>
+    </footer>
+
+    <script src="game.js"></script>
+</body>
+</html>
